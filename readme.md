@@ -6,7 +6,7 @@
 
 前端界的好文精读，每周更新！
 
-最新精读：<a href="./数学之美/296.%E6%89%8B%E5%8A%A8%E7%AE%97%E6%A0%B9%E5%8F%B7.md">296.手动算根号</a>
+最新精读：<a href="./前沿技术/297.%E7%B2%BE%E8%AF%BB%E3%80%8AGold%20VM%20Manager%EF%BC%9A%E7%BB%99%20AI%20%E7%BC%96%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%80%E5%8F%B0%E9%9A%94%E7%A6%BB%E8%99%9A%E6%8B%9F%E6%9C%BA%E3%80%8B.md">297.精读《Gold VM Manager：给 AI 编程智能体一台隔离虚拟机》</a>
 
 素材来源：[周刊参考池](https://github.com/ascoders/weekly/issues/2)
 
@@ -210,6 +210,7 @@
 - <a href="./前沿技术/281.%E7%B2%BE%E8%AF%BB%E3%80%8A%E8%87%AA%E7%94%B1%20%2B%20%E7%A3%81%E8%B4%B4%E6%B7%B7%E5%90%88%E5%B8%83%E5%B1%80%E3%80%8B.md">281.精读《自由 + 磁贴混合布局》</a>
 - <a href="./前沿技术/282.%E7%B2%BE%E8%AF%BB%E3%80%8A%E8%87%AA%E7%94%B1%E5%B8%83%E5%B1%80%E5%90%B8%E9%99%84%E7%BA%BF%E7%9A%84%E5%AE%9E%E7%8E%B0%E3%80%8B.md">282.精读《自由布局吸附线的实现》</a>
 - <a href="./前沿技术/287.%E7%B2%BE%E8%AF%BB%E3%80%8AVisActor%20%E6%95%B0%E6%8D%AE%E5%8F%AF%E8%A7%86%E5%8C%96%E5%B7%A5%E5%85%B7%E3%80%8B.md">287.精读《VisActor 数据可视化工具》</a>
+- <a href="./前沿技术/297.%E7%B2%BE%E8%AF%BB%E3%80%8AGold%20VM%20Manager%EF%BC%9A%E7%BB%99%20AI%20%E7%BC%96%E7%A8%8B%E6%99%BA%E8%83%BD%E4%BD%93%E4%B8%80%E5%8F%B0%E9%9A%94%E7%A6%BB%E8%99%9A%E6%8B%9F%E6%9C%BA%E3%80%8B.md">297.精读《Gold VM Manager：给 AI 编程智能体一台隔离虚拟机》</a>
 
 ### TS 类型体操
 
